@@ -68,15 +68,15 @@ flowchart LR
 | 🚪 | **LLM API Gateway** | OpenAI-compatible entry point for internal LLMs — auth, quotas, routing, streaming | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
 | 🛠️ | **Serving Ops Toolkit** | Dashboards, alerts and runbooks-as-code for the inference fleet | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
 | ☸️ | **K8s Deploy Pipeline** | Manifests / charts and rollout flow for model-serving workloads | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
-| 🗺️ | [**model-atlas**](https://github.com/noahwannagohome/model-atlas) | 그림으로 보는 신경망 구조와 실행 기술 · Neural network architectures and the techniques that run them, illustrated | ![](https://img.shields.io/badge/-public-00838f?style=flat-square&logo=github&logoColor=white) |
+| 🗺️ | [**model-diorama**](https://github.com/noahwannagohome/model-diorama) | 그림으로 보는 신경망 구조와 실행 기술 · Neural network architectures and the techniques that run them, illustrated · [Live](https://modeldiorama.vercel.app/) | ![](https://img.shields.io/badge/-public-00838f?style=flat-square&logo=github&logoColor=white) |
 
 <br/>
 
 ### 🗺️ Public side project
 
 <p align="center">
-  <a href="https://github.com/noahwannagohome/model-atlas">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=noahwannagohome&repo=model-atlas&theme=midnight-purple&bg_color=0f2027&title_color=4dd0e1&icon_color=4dd0e1&text_color=e0f7fa&border_color=2c5364" alt="model-atlas"/>
+  <a href="https://github.com/noahwannagohome/model-diorama">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=noahwannagohome&repo=model-diorama&theme=midnight-purple&bg_color=0f2027&title_color=4dd0e1&icon_color=4dd0e1&text_color=e0f7fa&border_color=2c5364" alt="model-diorama"/>
   </a>
 </p>
 
