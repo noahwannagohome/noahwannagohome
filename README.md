@@ -68,7 +68,7 @@ flowchart LR
 | 🚪 | **LLM API Gateway** | OpenAI-compatible entry point for internal LLMs — auth, quotas, routing, streaming | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
 | 🛠️ | **Serving Ops Toolkit** | Dashboards, alerts and runbooks-as-code for the inference fleet | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
 | ☸️ | **K8s Deploy Pipeline** | Manifests / charts and rollout flow for model-serving workloads | ![](https://img.shields.io/badge/-internal%20Git-37474f?style=flat-square&logo=git&logoColor=white) |
-| 🗺️ | [**model-atlas**](https://github.com/noahwannagohome/model-atlas) | 그림으로 보는 신경망 구조와 실행 기술 — neural nets, drawn | ![](https://img.shields.io/badge/-public-00838f?style=flat-square&logo=github&logoColor=white) |
+| 🗺️ | [**model-atlas**](https://github.com/noahwannagohome/model-atlas) | 그림으로 보는 신경망 구조와 실행 기술 · Neural network architectures and the techniques that run them, illustrated | ![](https://img.shields.io/badge/-public-00838f?style=flat-square&logo=github&logoColor=white) |
 
 <br/>
 
